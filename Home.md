@@ -26,12 +26,14 @@
 [[Potato Liver]]  
 [[Basic Rainbow Core]]  
 [[Advanced Rainbow Core]]  
-[[Wallum]]  
-[[Cooking Wallum]]  
-[[Eating Wallum]]  
-[[Grinding Wallum]]  
-[[Storage Wallum]]  
-[[StorAxe Wallum]]  
+[[Wallums]]
+  - [[Wallum]]
+  - [[Cooking Wallum]]
+  - [[Eating Wallum]]
+  - [[Grinding Wallum]]
+  - [[Storage Wallum]]
+  - [[StorAxe Wallum]]
+
 [[Wallum Dust]]
 
 ####Blocks:
