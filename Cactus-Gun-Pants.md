@@ -1,0 +1,1 @@
+The Cactus Gun Pants are a variant of the [[Cactus Gun]] worn as armor.  They allow the wearer to shoot cactus by pressing a key (defaults to C) as if they used a Cactus Gun, including sneaking effects.
