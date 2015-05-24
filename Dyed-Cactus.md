@@ -1,0 +1,1 @@
+Dyed Cactus is a colored block obtained by using any dye on Cactus or Dyed Cactus.  It will grow randomly cactus of the same color, and can be smelted to get the dye of that color.
