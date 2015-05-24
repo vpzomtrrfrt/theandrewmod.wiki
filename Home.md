@@ -1,8 +1,7 @@
-Welcome to The Andrew Mod wiki!
+###Welcome to The Andrew Mod wiki!
 
 
-
-
-Items:
+<br><br><br>
+####Items:
 
 [[Cactus Gun]]
