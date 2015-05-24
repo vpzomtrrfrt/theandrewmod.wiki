@@ -48,6 +48,7 @@
 [[Sided Chest]]  
 [[tile.sideSlab.name]]  
 [[TNT Chest]]  
+[[Wallumagical Chest]]
 
 ####Mobs:
 
