@@ -1,0 +1,1 @@
+The HP Creeper is a black Creeper that throws Splash Potions of Healing.  If it becomes charged by being struck with lightning, it throws them faster.  When killed, it drops Redstone and Gunpowder.
