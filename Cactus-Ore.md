@@ -1,1 +1,1 @@
-Cactus Ore spawns naturally in the world and can be broken with a pickaxe instantly.  It drops cactus when mined.
+Cactus Ore is an ore that spawns naturally in the world and can be broken with a pickaxe instantly.  It drops cactus when mined.
