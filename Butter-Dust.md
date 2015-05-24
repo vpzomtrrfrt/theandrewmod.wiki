@@ -1,0 +1,1 @@
+Butter Dust is a food item that gives the effects Speed, Nausea, and Mining Fatigue.  This can be useful for quick travel across flat terrain.
