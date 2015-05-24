@@ -1,0 +1,1 @@
+Clustering is a potion effect obtained from a [[Butter Cluster]] that will damage any nearby entities, including the one with the effect.
