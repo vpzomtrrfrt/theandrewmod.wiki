@@ -1,0 +1,1 @@
+Charlie is a dyeable Chicken.  It spawns in brown, but its color can be changed by clicking it with a dye.  It drops its dye when it dies.  It can be bred with Seeds.  It spawns with a 10% chance when using Shears on [[Jack]].
