@@ -68,3 +68,13 @@
 
 [[Cactus|Cactus (enchantment)]]  
 [[Cluster Protection]]  
+
+####Commands:
+
+[[/789|789]]  
+[[/beacactus|beacactus]]  
+[[/beacommandblock|beacommandblock]]  
+[[/firmmatress|firmmatress]]  
+[[/radiation|radiation]]  
+[[/snorlax|snorlax]]  
+[[/yes|yes]]  
