@@ -1,0 +1,1 @@
+The Zombie Cow is a cow that is a zombie.  It spawns at night.  It walks slowly toward players and Villagers, and attacks them.  It drops Rotten Flesh and Raw Beef, or Cooked Beef if it is on fire.
