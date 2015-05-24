@@ -1,0 +1,1 @@
+Plastic Utensils Damage is a damage type from the [[Potato Liver]] and the [[Plastic Utensils]].  It ignores armor and creative mode, and has a 90% chance to drop [[Plastic Utensils]] when an entity dies from it.
