@@ -1,0 +1,1 @@
+Redstone Cake is a cake that gives a comparator output based on how much it is eaten.
