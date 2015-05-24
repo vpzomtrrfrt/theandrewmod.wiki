@@ -1,1 +1,1 @@
-The Cactus Gun Jetpack is a chestplate item that allows the wearer to press a key (defaults to V) to create a small explosion beneath their feet to propel them upward.
+The Cactus Gun Jetpack is a chestplate item that allows the wearer to press a key (defaults to V) to create a small explosion beneath their feet to propel them upward, provided they have cactus, using mechanics from the [[Cactus Gun]].  It also shoots harmless cactus.
