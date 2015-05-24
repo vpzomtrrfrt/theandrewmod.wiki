@@ -1,6 +1,7 @@
 The Luck Egg is a throwable item that does random things when it hits a block.
 
 ##Crafting
+![](images/craftingLuckEgg.png)  
 The Luck Egg is crafted using 4 Redstone, 4 Gold Nuggets, and 1 Egg.
 
 ##Possibilities
