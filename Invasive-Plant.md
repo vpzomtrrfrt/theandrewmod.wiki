@@ -1,1 +1,1 @@
-The Invasive Plant is a flower that spawns more Invasive Plants around it that fall from very high.  It's kinda cool to watch, but could cause lag and terrain problems.
+The Invasive Plant is a flower that spawns more Invasive Plants around it that fall from very high.  It's kinda cool to watch, but could cause lag and terrain problems.  It is obtainable by killing [[Thomas]].
