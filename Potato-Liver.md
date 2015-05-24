@@ -1,0 +1,1 @@
+The Potato Liver is an item that, when picked up or eaten, causes 100 [[Plastic Utensils Damage]] to the player that did so.  Upon picking it up, the item is deleted instead of being obtained.
