@@ -1,3 +1,3 @@
 Butter Dust is a food item that gives the effects Speed, Nausea, and Mining Fatigue when eaten or dropped into a fire.  This can be useful for quick travel across flat terrain.
 ##Crafting
-![](http://colin.reederhome.net/mc/crafting.php?d=eyJtYXAiOnsiMSI6Imk6bWM6Z29sZF9udWdnZXQiLCIyIjoiaTptYzpidWNrZXRfbWlsayIsIjMiOiJpOnRoZWFuZHJld21vZDpwbGFzdGljVXRlbnNpbHMiLCI0IjoiYjp0aGVhbmRyZXdtb2Q6aW52YXNpdmVQbGFudDpmIn0sInJlY2lwZSI6IjEyIDM0IiwicmVzdWx0IjoiaTp0aGVhbmRyZXdtb2Q6YnV0dGVyRHVzdCJ9)
+![](images/butterDustCrafting.png)
