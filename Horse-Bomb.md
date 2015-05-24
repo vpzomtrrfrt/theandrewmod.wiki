@@ -1,0 +1,1 @@
+The Horse Bomb is an item that, when used, launches a horse that will explode when it hits a block.  It is obtained with a low chance by breaking leaves in certain biomes, including Desert and Beach.
