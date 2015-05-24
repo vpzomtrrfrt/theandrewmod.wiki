@@ -46,6 +46,7 @@
 [[Rainbow Machine]]  
 [[Redstone Cake]]  
 [[Sided Chest]]  
+[[tile.sideSlab.name]]  
 [[TNT Chest]]  
 
 ####Mobs:
