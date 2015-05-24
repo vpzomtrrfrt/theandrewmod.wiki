@@ -1,0 +1,1 @@
+The Plastic Utensils is an item that can be used to instantly kill most entities by applying 100 [[Plastic Utensils Damage]].
