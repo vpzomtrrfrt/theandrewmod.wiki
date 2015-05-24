@@ -1,1 +1,1 @@
-The Jump Pad is a block that applies Jump Boost to entities standing above it, usually leading to death.
+The Jump Pad is a block that applies Jump Boost to entities standing above it, usually leading to death.  It can be obtained by using a [[tile.sideSlab.name]] on a [[tile.sideSlab.name]].
