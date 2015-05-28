@@ -1,0 +1,1 @@
+`/yes` is a command with no arguments that sends 8 chat messages to the player that used it saying "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy".  It also makes Villager noises.
