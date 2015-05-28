@@ -1,1 +1,1 @@
-Cactus is an enchantment that causes anything hit with the enchanted item to drop cactus.  When applied to armor, the wearer drops cactus when hit.
+Cactus is an enchantment that causes anything hit with the enchanted item to drop Cactus.  When applied to armor, the wearer drops Cactus when hit.
