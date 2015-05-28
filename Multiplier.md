@@ -1,0 +1,1 @@
+The Multiplier is an item that can be used on Primed TNT to deactivate it.  The TNT will disappear and a block of TNT will be dropped in its place.  It has 21 uses.  It does not stack.  It can be obtained from a [[Luck Egg]].
